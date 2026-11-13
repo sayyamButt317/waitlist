@@ -5,8 +5,8 @@
   "type": "module",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon --env-file .env index.js",
-    "start": "node --env-file .env index.js"
+    "dev": "node init && nodemon --env-file .env index.js",
+    "start": "node init && node --env-file .env index.js"
   },
   "author": "",
   "license": "ISC",
